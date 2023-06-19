@@ -1,6 +1,6 @@
 A compilation of goals and design components: 
 
-The goal of this works it to increase student participation in online and classroom settings. The following is a list of tentative aspects to the design which would should be included. Please note that each mode should have a distinctive way in which participation can be quantified and measured.
+The goal of this works it to increase student participation in online and classroom settings. The following is a list of tentative aspects to the design which should be included. Please note that each mode should have a distinctive way in which participation can be quantified and measured.
 
 - A game mode in which students can compete to answer questions documented by the teacher. There should be a clear aspect of competition including a leaderboard and possible winner. There should also be a time limit to answer each question 
 
