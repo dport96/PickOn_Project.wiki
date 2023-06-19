@@ -8,4 +8,4 @@ The goal of this works it to increase student participation in online and classr
 
 -  A mode in which students can be randomly placed into groups of specific sizes. This is to increase and encourage collaboration amongst peers
 
-- 
+- A mode based off of the original PickOn model in which students are randomly selected upon. If selected, students can choose to answer the instructors question and receive credit for their participation. Should they do so, their name will be withdrawn from the available roster. Should a student choose to "pass" their name will be placed back into the pool of available students to call on. Students can also volunteer to answer questions. 
