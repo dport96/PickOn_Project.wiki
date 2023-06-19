@@ -1,1 +1,1 @@
-Out design components here?
+A compilation of goals and design components
