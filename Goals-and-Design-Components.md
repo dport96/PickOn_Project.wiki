@@ -8,4 +8,4 @@ The goal of this works it to increase student participation in online and classr
 
 - A mode based off of the original PickOn model in which students are randomly selected upon. If selected, students can choose to answer the instructors question and receive credit for their participation. Should they do so, their name will be withdrawn from the available roster. Should a student choose to "pass", their name will be placed back into the pool of available students to call on. Students can also volunteer to answer questions. 
 
-A PowerPoint depicting the software's tentative design: [PickOn design](https://github.com/anmell/PickOn/blob/main/PickOn%20Prototype%20Design.odp)
+A PowerPoint depicting the software's tentative design: [PickOn design](https://www.figma.com/file/eYBt7ErqxwfXFGWEec8jRg/PickOn-Prototype-Design?type=whiteboard&node-id=0%3A1&t=2lNbXxHzTQa8S7ld-1)
